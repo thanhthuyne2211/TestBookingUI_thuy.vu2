@@ -32,13 +32,13 @@
    
   <div class="report_chart">
     <div class="chart">
-      <svg id="pie-chart" data-results="3,2,0" data-total="5">
+      <svg id="pie-chart" data-results="4,2,0" data-total="6">
         <path class="status failed" />
-        <path class="shadow failed" data-status="failed"><title>Failed: 3/5</title></path>
+        <path class="shadow failed" data-status="failed"><title>Failed: 4/6</title></path>
         <path class="status passed" />
-        <path class="shadow passed" data-status="passed"><title>Passed: 2/5</title></path>
+        <path class="shadow passed" data-status="passed"><title>Passed: 2/6</title></path>
         <path class="status skipped" />
-        <path class="shadow skipped" data-status="skipped"><title>Skipped: 0/5</title></path>
+        <path class="shadow skipped" data-status="skipped"><title>Skipped: 0/6</title></path>
       </svg>
     </div>
   </div>
@@ -46,14 +46,14 @@
    
   <div class="report_test-results">
     <div class="report_test-result specs">
-        <div class="total-specs" title="Filter all specs"><span class="txt">Total specs</span><span class="value">5</span></div>
-        <div class="fail spec-filter" data-status="failed" title="Filter failed specs"><span class="value">3</span></div>
+        <div class="total-specs" title="Filter all specs"><span class="txt">Total specs</span><span class="value">6</span></div>
+        <div class="fail spec-filter" data-status="failed" title="Filter failed specs"><span class="value">4</span></div>
         <div class="pass spec-filter" data-status="passed" title="Filter passed specs"><span class="value">2</span></div>
         <div class="skip spec-filter" data-status="skipped" title="Filter skipped specs"><span class="value">0</span></div>
     </div>
     <div class="report_test-result scenarios">
-        <div class="total-scenarios"><span class="txt">Total scenario</span><span class="value">42</span></div>
-        <div class="fail scenario-stats" data-status="failed"><span class="value">7</span></div>
+        <div class="total-scenarios"><span class="txt">Total scenario</span><span class="value">45</span></div>
+        <div class="fail scenario-stats" data-status="failed"><span class="value">9</span></div>
         <div class="pass scenario-stats" data-status="passed"><span class="value">14</span></div>
         <div class="skip scenario-stats" data-status="skipped"><span class="value">0</span></div>
     </div>
@@ -69,15 +69,15 @@
     
     <li>
       <label>Success Rate </label>
-      <span>40%</span>
+      <span>33%</span>
     </li>
     <li>
       <label>Total Time </label>
-      <span>00:09:00</span>
+      <span>00:09:47</span>
     </li>
     <li>
       <label>Generated On </label>
-      <span>Dec 31, 2026 at 11:17am</span>
+      <span>Dec 31, 2026 at 11:45am</span>
     </li>
   </ul>
 
@@ -119,7 +119,7 @@
               <li class="failed spec-name selected">
             
               <span id="scenarioName" class="scenarioname">Chọn Reserve Now bị lỗi</span>
-              <span id="time" class="time">00:02:57</span>
+              <span id="time" class="time">00:02:59</span>
             </li>
           </a>
           
@@ -128,7 +128,7 @@
               <li class="failed spec-name">
             
               <span id="scenarioName" class="scenarioname">Đặt phòng thành công</span>
-              <span id="time" class="time">00:01:51</span>
+              <span id="time" class="time">00:01:45</span>
             </li>
           </a>
           
@@ -137,7 +137,25 @@
               <li class="failed spec-name">
             
               <span id="scenarioName" class="scenarioname">Đặt phòng thất bại</span>
-              <span id="time" class="time">00:02:42</span>
+              <span id="time" class="time">00:02:49</span>
+            </li>
+          </a>
+          
+          <a href="06_mo_form_dat_phong_that_bai.html">
+            
+              <li class="failed spec-name">
+            
+              <span id="scenarioName" class="scenarioname">Mở form đặt phòng thất bại</span>
+              <span id="time" class="time">00:00:41</span>
+            </li>
+          </a>
+          
+          <a href="01_mo_form_dat_phong_thanh_cong.html">
+            
+              <li class="passed spec-name">
+            
+              <span id="scenarioName" class="scenarioname">Mở form đặt phòng thành công</span>
+              <span id="time" class="time">00:00:13</span>
             </li>
           </a>
           
@@ -147,15 +165,6 @@
             
               <span id="scenarioName" class="scenarioname">Quay lại lịch phòng</span>
               <span id="time" class="time">00:00:06</span>
-            </li>
-          </a>
-          
-          <a href="01_mo_form_dat_phong_thanh_cong.html">
-            
-              <li class="passed spec-name">
-            
-              <span id="scenarioName" class="scenarioname">Mở form đặt phòng thành công</span>
-              <span id="time" class="time">00:00:12</span>
             </li>
           </a>
           
@@ -187,7 +196,7 @@
               <i class="fa fa-clipboard" aria-hidden="true" title="Copy to Clipboard"></i>
           </button>
         </div>
-        <span class="time">00:02:57</span>
+        <span class="time">00:02:59</span>
       </div>
 
 	
@@ -248,7 +257,7 @@
   <div class="scenario-head">
     <h3 class="head borderBottom">Khi số điện thoại có chữ</h3>
     
-    <span class="time">00:00:17</span>
+    <span class="time">00:00:19</span>
 
 	
   
@@ -867,13 +876,13 @@
         <h4 class="error-message">
           <pre>java.lang.AssertionError: [Phải có thông báo lỗi, thực tế hệ thống vẫn tạo booking (Booking Confirmed)] <br/>Expecting actual not to be empty</pre>
         </h4>
-        <pre class="stacktrace">java.lang.AssertionError: [Phải có thông báo lỗi, thực tế hệ thống vẫn tạo booking (Booking Confirmed)] <br/>Expecting actual not to be empty<br/>	at steps.ReservationSteps.verifyAnyError(ReservationSteps.java:112)<br/>	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)<br/>	at java.base/java.lang.reflect.Method.invoke(Method.java:580)<br/>	at com.thoughtworks.gauge.execution.MethodExecutor.execute(MethodExecutor.java:31)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStepMethod(StepExecutionStage.java:66)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStep(StepExecutionStage.java:59)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.execute(StepExecutionStage.java:41)<br/>	at com.thoughtworks.gauge.execution.ExecutionPipeline.start(ExecutionPipeline.java:19)<br/>	at com.thoughtworks.gauge.processor.ExecuteStepProcessor.process(ExecuteStepProcessor.java:40)<br/>	at com.thoughtworks.gauge.RunnerServiceHandler.lambda$executeStep$7(RunnerServiceHandler.java:166)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)<br/>	at java.base/java.lang.Thread.run(Thread.java:1583)<br/></pre>
+        <pre class="stacktrace">java.lang.AssertionError: [Phải có thông báo lỗi, thực tế hệ thống vẫn tạo booking (Booking Confirmed)] <br/>Expecting actual not to be empty<br/>	at steps.ReservationSteps.verifyAnyError(ReservationSteps.java:124)<br/>	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)<br/>	at java.base/java.lang.reflect.Method.invoke(Method.java:580)<br/>	at com.thoughtworks.gauge.execution.MethodExecutor.execute(MethodExecutor.java:31)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStepMethod(StepExecutionStage.java:66)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStep(StepExecutionStage.java:59)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.execute(StepExecutionStage.java:41)<br/>	at com.thoughtworks.gauge.execution.ExecutionPipeline.start(ExecutionPipeline.java:19)<br/>	at com.thoughtworks.gauge.processor.ExecuteStepProcessor.process(ExecuteStepProcessor.java:40)<br/>	at com.thoughtworks.gauge.RunnerServiceHandler.lambda$executeStep$7(RunnerServiceHandler.java:166)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)<br/>	at java.base/java.lang.Thread.run(Thread.java:1583)<br/></pre>
       </div>
       
          <div class="screenshot-container">
           <div class="screenshot">
-            <a href="../images/screenshot-b2e8a255-f793-4065-b75f-14301f0627ed.png" rel="lightbox">
-              <img src="../images/screenshot-b2e8a255-f793-4065-b75f-14301f0627ed.png" class="screenshot-thumbnail" />
+            <a href="../images/screenshot-e72c5229-8c2b-4675-a0de-26c27e468d55.png" rel="lightbox">
+              <img src="../images/screenshot-e72c5229-8c2b-4675-a0de-26c27e468d55.png" class="screenshot-thumbnail" />
             </a>
           </div>
         </div>
@@ -914,7 +923,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:02</span>
+      <span class="time">Execution Time : 00:00:04</span>
     </h5>
   
   <div class="step-info failed">
@@ -981,8 +990,8 @@
       
          <div class="screenshot-container">
           <div class="screenshot">
-            <a href="../images/screenshot-f3a7b8fb-975f-4128-b41a-7e4f872076f4.png" rel="lightbox">
-              <img src="../images/screenshot-f3a7b8fb-975f-4128-b41a-7e4f872076f4.png" class="screenshot-thumbnail" />
+            <a href="../images/screenshot-c8d86494-3323-4768-ad73-91c894dcbaab.png" rel="lightbox">
+              <img src="../images/screenshot-c8d86494-3323-4768-ad73-91c894dcbaab.png" class="screenshot-thumbnail" />
             </a>
           </div>
         </div>
@@ -1138,7 +1147,7 @@
   <div class="scenario-head">
     <h3 class="head borderBottom">Khi họ, tên, email hoặc số điện thoại chỉ có khoảng trắng</h3>
     
-    <span class="time">00:00:07</span>
+    <span class="time">00:00:08</span>
 
 	
   
@@ -1883,7 +1892,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
+      <span class="time">Execution Time : 00:00:01</span>
     </h5>
   
   <div class="step-info passed">
@@ -1967,7 +1976,7 @@
   <div class="scenario-head">
     <h3 class="head borderBottom">Khi họ, tên, email hoặc số điện thoại chỉ có khoảng trắng</h3>
     
-    <span class="time">00:00:08</span>
+    <span class="time">00:00:07</span>
 
 	
   
@@ -3541,7 +3550,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
+      <span class="time">Execution Time : 00:00:01</span>
     </h5>
   
   <div class="step-info passed">
@@ -4256,13 +4265,13 @@
         <h4 class="error-message">
           <pre>java.lang.AssertionError: [Phải có thông báo lỗi, thực tế hệ thống vẫn tạo booking (Booking Confirmed)] <br/>Expecting actual not to be empty</pre>
         </h4>
-        <pre class="stacktrace">java.lang.AssertionError: [Phải có thông báo lỗi, thực tế hệ thống vẫn tạo booking (Booking Confirmed)] <br/>Expecting actual not to be empty<br/>	at steps.ReservationSteps.verifyAnyError(ReservationSteps.java:112)<br/>	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)<br/>	at java.base/java.lang.reflect.Method.invoke(Method.java:580)<br/>	at com.thoughtworks.gauge.execution.MethodExecutor.execute(MethodExecutor.java:31)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStepMethod(StepExecutionStage.java:66)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStep(StepExecutionStage.java:59)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.execute(StepExecutionStage.java:41)<br/>	at com.thoughtworks.gauge.execution.ExecutionPipeline.start(ExecutionPipeline.java:19)<br/>	at com.thoughtworks.gauge.processor.ExecuteStepProcessor.process(ExecuteStepProcessor.java:40)<br/>	at com.thoughtworks.gauge.RunnerServiceHandler.lambda$executeStep$7(RunnerServiceHandler.java:166)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)<br/>	at java.base/java.lang.Thread.run(Thread.java:1583)<br/></pre>
+        <pre class="stacktrace">java.lang.AssertionError: [Phải có thông báo lỗi, thực tế hệ thống vẫn tạo booking (Booking Confirmed)] <br/>Expecting actual not to be empty<br/>	at steps.ReservationSteps.verifyAnyError(ReservationSteps.java:124)<br/>	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)<br/>	at java.base/java.lang.reflect.Method.invoke(Method.java:580)<br/>	at com.thoughtworks.gauge.execution.MethodExecutor.execute(MethodExecutor.java:31)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStepMethod(StepExecutionStage.java:66)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStep(StepExecutionStage.java:59)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.execute(StepExecutionStage.java:41)<br/>	at com.thoughtworks.gauge.execution.ExecutionPipeline.start(ExecutionPipeline.java:19)<br/>	at com.thoughtworks.gauge.processor.ExecuteStepProcessor.process(ExecuteStepProcessor.java:40)<br/>	at com.thoughtworks.gauge.RunnerServiceHandler.lambda$executeStep$7(RunnerServiceHandler.java:166)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)<br/>	at java.base/java.lang.Thread.run(Thread.java:1583)<br/></pre>
       </div>
       
          <div class="screenshot-container">
           <div class="screenshot">
-            <a href="../images/screenshot-224b628a-4aa0-4b55-9aa8-51a0307464e9.png" rel="lightbox">
-              <img src="../images/screenshot-224b628a-4aa0-4b55-9aa8-51a0307464e9.png" class="screenshot-thumbnail" />
+            <a href="../images/screenshot-fa60fc25-cff4-4309-9e09-37b1c6b1a107.png" rel="lightbox">
+              <img src="../images/screenshot-fa60fc25-cff4-4309-9e09-37b1c6b1a107.png" class="screenshot-thumbnail" />
             </a>
           </div>
         </div>
@@ -4370,8 +4379,8 @@
       
          <div class="screenshot-container">
           <div class="screenshot">
-            <a href="../images/screenshot-ce42d2a6-613a-451b-8d2d-d0a8ed59b9f8.png" rel="lightbox">
-              <img src="../images/screenshot-ce42d2a6-613a-451b-8d2d-d0a8ed59b9f8.png" class="screenshot-thumbnail" />
+            <a href="../images/screenshot-a832411d-a280-4081-b2ae-8e9cf349c936.png" rel="lightbox">
+              <img src="../images/screenshot-a832411d-a280-4081-b2ae-8e9cf349c936.png" class="screenshot-thumbnail" />
             </a>
           </div>
         </div>
@@ -4954,7 +4963,7 @@
   
     
       <span>
-        xóa trống ô 
+        xóa nội dung ô 
       </span>
     
   
@@ -5021,7 +5030,7 @@
   
     
       <span>
-        xóa trống ô 
+        xóa nội dung ô 
       </span>
     
   
@@ -5088,7 +5097,7 @@
   
     
       <span>
-        xóa trống ô 
+        xóa nội dung ô 
       </span>
     
   
@@ -5155,7 +5164,7 @@
   
     
       <span>
-        xóa trống ô 
+        xóa nội dung ô 
       </span>
     
   
@@ -5556,7 +5565,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
+      <span class="time">Execution Time : 00:00:01</span>
     </h5>
   
   <div class="step-info passed">
@@ -5669,7 +5678,7 @@
   <div class="scenario-head">
     <h3 class="head borderBottom">Khi để trống họ, tên, email hoặc số điện thoại</h3>
     
-    <span class="time">00:00:08</span>
+    <span class="time">00:00:07</span>
 
 	
   
@@ -6135,7 +6144,7 @@
   
     
       <span>
-        xóa trống ô 
+        xóa nội dung ô 
       </span>
     
   
@@ -7015,7 +7024,7 @@
   
     
       <span>
-        xóa trống ô 
+        xóa nội dung ô 
       </span>
     
   
@@ -7345,7 +7354,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
+      <span class="time">Execution Time : 00:00:01</span>
     </h5>
   
   <div class="step-info passed">
@@ -7895,7 +7904,7 @@
   
     
       <span>
-        xóa trống ô 
+        xóa nội dung ô 
       </span>
     
   
@@ -8775,7 +8784,7 @@
   
     
       <span>
-        xóa trống ô 
+        xóa nội dung ô 
       </span>
     
   
@@ -9213,7 +9222,7 @@
   <div class="scenario-head">
     <h3 class="head borderBottom">Khi email sai định dạng</h3>
     
-    <span class="time">00:00:08</span>
+    <span class="time">00:00:07</span>
 
 	
   
@@ -10909,7 +10918,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
+      <span class="time">Execution Time : 00:00:01</span>
     </h5>
   
   <div class="step-info passed">
@@ -12818,7 +12827,7 @@
   <div class="scenario-head">
     <h3 class="head borderBottom">Khi họ, tên hoặc số điện thoại sai độ dài</h3>
     
-    <span class="time">00:00:08</span>
+    <span class="time">00:00:09</span>
 
 	
   
@@ -13630,7 +13639,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
+      <span class="time">Execution Time : 00:00:01</span>
     </h5>
   
   <div class="step-info passed">
@@ -14526,7 +14535,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
+      <span class="time">Execution Time : 00:00:01</span>
     </h5>
   
   <div class="step-info passed">
@@ -15506,7 +15515,7 @@
   <div class="scenario-head">
     <h3 class="head borderBottom">Khi họ, tên hoặc số điện thoại sai độ dài</h3>
     
-    <span class="time">00:00:08</span>
+    <span class="time">00:00:09</span>
 
 	
   
@@ -17214,7 +17223,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
+      <span class="time">Execution Time : 00:00:01</span>
     </h5>
   
   <div class="step-info passed">

@@ -32,13 +32,13 @@
    
   <div class="report_chart">
     <div class="chart">
-      <svg id="pie-chart" data-results="3,2,0" data-total="5">
+      <svg id="pie-chart" data-results="4,2,0" data-total="6">
         <path class="status failed" />
-        <path class="shadow failed" data-status="failed"><title>Failed: 3/5</title></path>
+        <path class="shadow failed" data-status="failed"><title>Failed: 4/6</title></path>
         <path class="status passed" />
-        <path class="shadow passed" data-status="passed"><title>Passed: 2/5</title></path>
+        <path class="shadow passed" data-status="passed"><title>Passed: 2/6</title></path>
         <path class="status skipped" />
-        <path class="shadow skipped" data-status="skipped"><title>Skipped: 0/5</title></path>
+        <path class="shadow skipped" data-status="skipped"><title>Skipped: 0/6</title></path>
       </svg>
     </div>
   </div>
@@ -46,14 +46,14 @@
    
   <div class="report_test-results">
     <div class="report_test-result specs">
-        <div class="total-specs" title="Filter all specs"><span class="txt">Total specs</span><span class="value">5</span></div>
-        <div class="fail spec-filter" data-status="failed" title="Filter failed specs"><span class="value">3</span></div>
+        <div class="total-specs" title="Filter all specs"><span class="txt">Total specs</span><span class="value">6</span></div>
+        <div class="fail spec-filter" data-status="failed" title="Filter failed specs"><span class="value">4</span></div>
         <div class="pass spec-filter" data-status="passed" title="Filter passed specs"><span class="value">2</span></div>
         <div class="skip spec-filter" data-status="skipped" title="Filter skipped specs"><span class="value">0</span></div>
     </div>
     <div class="report_test-result scenarios">
-        <div class="total-scenarios"><span class="txt">Total scenario</span><span class="value">42</span></div>
-        <div class="fail scenario-stats" data-status="failed"><span class="value">7</span></div>
+        <div class="total-scenarios"><span class="txt">Total scenario</span><span class="value">45</span></div>
+        <div class="fail scenario-stats" data-status="failed"><span class="value">9</span></div>
         <div class="pass scenario-stats" data-status="passed"><span class="value">14</span></div>
         <div class="skip scenario-stats" data-status="skipped"><span class="value">0</span></div>
     </div>
@@ -69,15 +69,15 @@
     
     <li>
       <label>Success Rate </label>
-      <span>40%</span>
+      <span>33%</span>
     </li>
     <li>
       <label>Total Time </label>
-      <span>00:09:00</span>
+      <span>00:09:47</span>
     </li>
     <li>
       <label>Generated On </label>
-      <span>Dec 31, 2026 at 11:17am</span>
+      <span>Dec 31, 2026 at 11:45am</span>
     </li>
   </ul>
 
@@ -119,7 +119,7 @@
               <li class="failed spec-name">
             
               <span id="scenarioName" class="scenarioname">Chọn Reserve Now bị lỗi</span>
-              <span id="time" class="time">00:02:57</span>
+              <span id="time" class="time">00:02:59</span>
             </li>
           </a>
           
@@ -128,7 +128,7 @@
               <li class="failed spec-name">
             
               <span id="scenarioName" class="scenarioname">Đặt phòng thành công</span>
-              <span id="time" class="time">00:01:51</span>
+              <span id="time" class="time">00:01:45</span>
             </li>
           </a>
           
@@ -137,7 +137,25 @@
               <li class="failed spec-name selected">
             
               <span id="scenarioName" class="scenarioname">Đặt phòng thất bại</span>
-              <span id="time" class="time">00:02:42</span>
+              <span id="time" class="time">00:02:49</span>
+            </li>
+          </a>
+          
+          <a href="06_mo_form_dat_phong_that_bai.html">
+            
+              <li class="failed spec-name">
+            
+              <span id="scenarioName" class="scenarioname">Mở form đặt phòng thất bại</span>
+              <span id="time" class="time">00:00:41</span>
+            </li>
+          </a>
+          
+          <a href="01_mo_form_dat_phong_thanh_cong.html">
+            
+              <li class="passed spec-name">
+            
+              <span id="scenarioName" class="scenarioname">Mở form đặt phòng thành công</span>
+              <span id="time" class="time">00:00:13</span>
             </li>
           </a>
           
@@ -147,15 +165,6 @@
             
               <span id="scenarioName" class="scenarioname">Quay lại lịch phòng</span>
               <span id="time" class="time">00:00:06</span>
-            </li>
-          </a>
-          
-          <a href="01_mo_form_dat_phong_thanh_cong.html">
-            
-              <li class="passed spec-name">
-            
-              <span id="scenarioName" class="scenarioname">Mở form đặt phòng thành công</span>
-              <span id="time" class="time">00:00:12</span>
             </li>
           </a>
           
@@ -187,7 +196,7 @@
               <i class="fa fa-clipboard" aria-hidden="true" title="Copy to Clipboard"></i>
           </button>
         </div>
-        <span class="time">00:02:42</span>
+        <span class="time">00:02:49</span>
       </div>
 
 	
@@ -250,7 +259,7 @@
   <div class="scenario-head">
     <h3 class="head borderBottom">Khi khách khác đặt cùng ngày trong lúc đang điền form</h3>
     
-    <span class="time">00:00:18</span>
+    <span class="time">00:00:17</span>
 
 	
   
@@ -964,13 +973,13 @@
         <h4 class="error-message">
           <pre>java.lang.AssertionError: [Phải có thông báo lỗi, thực tế không ở form đặt phòng] <br/>Expecting actual not to be empty</pre>
         </h4>
-        <pre class="stacktrace">java.lang.AssertionError: [Phải có thông báo lỗi, thực tế không ở form đặt phòng] <br/>Expecting actual not to be empty<br/>	at steps.ReservationSteps.verifyAnyError(ReservationSteps.java:112)<br/>	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)<br/>	at java.base/java.lang.reflect.Method.invoke(Method.java:580)<br/>	at com.thoughtworks.gauge.execution.MethodExecutor.execute(MethodExecutor.java:31)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStepMethod(StepExecutionStage.java:66)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStep(StepExecutionStage.java:59)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.execute(StepExecutionStage.java:41)<br/>	at com.thoughtworks.gauge.execution.ExecutionPipeline.start(ExecutionPipeline.java:19)<br/>	at com.thoughtworks.gauge.processor.ExecuteStepProcessor.process(ExecuteStepProcessor.java:40)<br/>	at com.thoughtworks.gauge.RunnerServiceHandler.lambda$executeStep$7(RunnerServiceHandler.java:166)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)<br/>	at java.base/java.lang.Thread.run(Thread.java:1583)<br/></pre>
+        <pre class="stacktrace">java.lang.AssertionError: [Phải có thông báo lỗi, thực tế không ở form đặt phòng] <br/>Expecting actual not to be empty<br/>	at steps.ReservationSteps.verifyAnyError(ReservationSteps.java:124)<br/>	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)<br/>	at java.base/java.lang.reflect.Method.invoke(Method.java:580)<br/>	at com.thoughtworks.gauge.execution.MethodExecutor.execute(MethodExecutor.java:31)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStepMethod(StepExecutionStage.java:66)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStep(StepExecutionStage.java:59)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.execute(StepExecutionStage.java:41)<br/>	at com.thoughtworks.gauge.execution.ExecutionPipeline.start(ExecutionPipeline.java:19)<br/>	at com.thoughtworks.gauge.processor.ExecuteStepProcessor.process(ExecuteStepProcessor.java:40)<br/>	at com.thoughtworks.gauge.RunnerServiceHandler.lambda$executeStep$7(RunnerServiceHandler.java:166)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)<br/>	at java.base/java.lang.Thread.run(Thread.java:1583)<br/></pre>
       </div>
       
          <div class="screenshot-container">
           <div class="screenshot">
-            <a href="../images/screenshot-d90327b5-a030-4c12-86a9-72741c03ea4b.png" rel="lightbox">
-              <img src="../images/screenshot-d90327b5-a030-4c12-86a9-72741c03ea4b.png" class="screenshot-thumbnail" />
+            <a href="../images/screenshot-7f0da3d0-efb7-4a19-9189-749b246797b2.png" rel="lightbox">
+              <img src="../images/screenshot-7f0da3d0-efb7-4a19-9189-749b246797b2.png" class="screenshot-thumbnail" />
             </a>
           </div>
         </div>
@@ -1890,13 +1899,13 @@
         <h4 class="error-message">
           <pre>java.lang.AssertionError: [Phải có thông báo lỗi, thực tế vẫn ở form, không có thông báo nào] <br/>Expecting actual not to be empty</pre>
         </h4>
-        <pre class="stacktrace">java.lang.AssertionError: [Phải có thông báo lỗi, thực tế vẫn ở form, không có thông báo nào] <br/>Expecting actual not to be empty<br/>	at steps.ReservationSteps.verifyAnyError(ReservationSteps.java:112)<br/>	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)<br/>	at java.base/java.lang.reflect.Method.invoke(Method.java:580)<br/>	at com.thoughtworks.gauge.execution.MethodExecutor.execute(MethodExecutor.java:31)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStepMethod(StepExecutionStage.java:66)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStep(StepExecutionStage.java:59)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.execute(StepExecutionStage.java:41)<br/>	at com.thoughtworks.gauge.execution.ExecutionPipeline.start(ExecutionPipeline.java:19)<br/>	at com.thoughtworks.gauge.processor.ExecuteStepProcessor.process(ExecuteStepProcessor.java:40)<br/>	at com.thoughtworks.gauge.RunnerServiceHandler.lambda$executeStep$7(RunnerServiceHandler.java:166)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)<br/>	at java.base/java.lang.Thread.run(Thread.java:1583)<br/></pre>
+        <pre class="stacktrace">java.lang.AssertionError: [Phải có thông báo lỗi, thực tế vẫn ở form, không có thông báo nào] <br/>Expecting actual not to be empty<br/>	at steps.ReservationSteps.verifyAnyError(ReservationSteps.java:124)<br/>	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)<br/>	at java.base/java.lang.reflect.Method.invoke(Method.java:580)<br/>	at com.thoughtworks.gauge.execution.MethodExecutor.execute(MethodExecutor.java:31)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStepMethod(StepExecutionStage.java:66)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStep(StepExecutionStage.java:59)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.execute(StepExecutionStage.java:41)<br/>	at com.thoughtworks.gauge.execution.ExecutionPipeline.start(ExecutionPipeline.java:19)<br/>	at com.thoughtworks.gauge.processor.ExecuteStepProcessor.process(ExecuteStepProcessor.java:40)<br/>	at com.thoughtworks.gauge.RunnerServiceHandler.lambda$executeStep$7(RunnerServiceHandler.java:166)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)<br/>	at java.base/java.lang.Thread.run(Thread.java:1583)<br/></pre>
       </div>
       
          <div class="screenshot-container">
           <div class="screenshot">
-            <a href="../images/screenshot-edd49613-cc2f-4f53-a363-8591588a6db0.png" rel="lightbox">
-              <img src="../images/screenshot-edd49613-cc2f-4f53-a363-8591588a6db0.png" class="screenshot-thumbnail" />
+            <a href="../images/screenshot-73428e2d-1101-488b-9743-e52b61ff415e.png" rel="lightbox">
+              <img src="../images/screenshot-73428e2d-1101-488b-9743-e52b61ff415e.png" class="screenshot-thumbnail" />
             </a>
           </div>
         </div>
@@ -2089,7 +2098,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
+      <span class="time">Execution Time : 00:00:01</span>
     </h5>
   
   <div class="step-info passed">
@@ -2192,7 +2201,7 @@
   <div class="scenario-head">
     <h3 class="head borderBottom">Khi ngày trả trùng hoặc trước ngày nhận</h3>
     
-    <span class="time">00:00:18</span>
+    <span class="time">00:00:17</span>
 
 	
   
@@ -2825,13 +2834,13 @@
         <h4 class="error-message">
           <pre>java.lang.AssertionError: [Phải có thông báo lỗi, thực tế không ở form đặt phòng] <br/>Expecting actual not to be empty</pre>
         </h4>
-        <pre class="stacktrace">java.lang.AssertionError: [Phải có thông báo lỗi, thực tế không ở form đặt phòng] <br/>Expecting actual not to be empty<br/>	at steps.ReservationSteps.verifyAnyError(ReservationSteps.java:112)<br/>	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)<br/>	at java.base/java.lang.reflect.Method.invoke(Method.java:580)<br/>	at com.thoughtworks.gauge.execution.MethodExecutor.execute(MethodExecutor.java:31)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStepMethod(StepExecutionStage.java:66)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStep(StepExecutionStage.java:59)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.execute(StepExecutionStage.java:41)<br/>	at com.thoughtworks.gauge.execution.ExecutionPipeline.start(ExecutionPipeline.java:19)<br/>	at com.thoughtworks.gauge.processor.ExecuteStepProcessor.process(ExecuteStepProcessor.java:40)<br/>	at com.thoughtworks.gauge.RunnerServiceHandler.lambda$executeStep$7(RunnerServiceHandler.java:166)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)<br/>	at java.base/java.lang.Thread.run(Thread.java:1583)<br/></pre>
+        <pre class="stacktrace">java.lang.AssertionError: [Phải có thông báo lỗi, thực tế không ở form đặt phòng] <br/>Expecting actual not to be empty<br/>	at steps.ReservationSteps.verifyAnyError(ReservationSteps.java:124)<br/>	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)<br/>	at java.base/java.lang.reflect.Method.invoke(Method.java:580)<br/>	at com.thoughtworks.gauge.execution.MethodExecutor.execute(MethodExecutor.java:31)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStepMethod(StepExecutionStage.java:66)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStep(StepExecutionStage.java:59)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.execute(StepExecutionStage.java:41)<br/>	at com.thoughtworks.gauge.execution.ExecutionPipeline.start(ExecutionPipeline.java:19)<br/>	at com.thoughtworks.gauge.processor.ExecuteStepProcessor.process(ExecuteStepProcessor.java:40)<br/>	at com.thoughtworks.gauge.RunnerServiceHandler.lambda$executeStep$7(RunnerServiceHandler.java:166)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)<br/>	at java.base/java.lang.Thread.run(Thread.java:1583)<br/></pre>
       </div>
       
          <div class="screenshot-container">
           <div class="screenshot">
-            <a href="../images/screenshot-8b3050c1-32b8-4cc4-bd75-cf09c2b666d8.png" rel="lightbox">
-              <img src="../images/screenshot-8b3050c1-32b8-4cc4-bd75-cf09c2b666d8.png" class="screenshot-thumbnail" />
+            <a href="../images/screenshot-80b33299-530d-4e6d-9e46-b5b0b12e5a70.png" rel="lightbox">
+              <img src="../images/screenshot-80b33299-530d-4e6d-9e46-b5b0b12e5a70.png" class="screenshot-thumbnail" />
             </a>
           </div>
         </div>
@@ -3045,7 +3054,7 @@
   <div class="scenario-head">
     <h3 class="head borderBottom">Khi ngày trả trùng hoặc trước ngày nhận</h3>
     
-    <span class="time">00:00:17</span>
+    <span class="time">00:00:18</span>
 
 	
   
@@ -3678,13 +3687,13 @@
         <h4 class="error-message">
           <pre>java.lang.AssertionError: [Phải có thông báo lỗi, thực tế không ở form đặt phòng] <br/>Expecting actual not to be empty</pre>
         </h4>
-        <pre class="stacktrace">java.lang.AssertionError: [Phải có thông báo lỗi, thực tế không ở form đặt phòng] <br/>Expecting actual not to be empty<br/>	at steps.ReservationSteps.verifyAnyError(ReservationSteps.java:112)<br/>	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)<br/>	at java.base/java.lang.reflect.Method.invoke(Method.java:580)<br/>	at com.thoughtworks.gauge.execution.MethodExecutor.execute(MethodExecutor.java:31)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStepMethod(StepExecutionStage.java:66)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStep(StepExecutionStage.java:59)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.execute(StepExecutionStage.java:41)<br/>	at com.thoughtworks.gauge.execution.ExecutionPipeline.start(ExecutionPipeline.java:19)<br/>	at com.thoughtworks.gauge.processor.ExecuteStepProcessor.process(ExecuteStepProcessor.java:40)<br/>	at com.thoughtworks.gauge.RunnerServiceHandler.lambda$executeStep$7(RunnerServiceHandler.java:166)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)<br/>	at java.base/java.lang.Thread.run(Thread.java:1583)<br/></pre>
+        <pre class="stacktrace">java.lang.AssertionError: [Phải có thông báo lỗi, thực tế không ở form đặt phòng] <br/>Expecting actual not to be empty<br/>	at steps.ReservationSteps.verifyAnyError(ReservationSteps.java:124)<br/>	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)<br/>	at java.base/java.lang.reflect.Method.invoke(Method.java:580)<br/>	at com.thoughtworks.gauge.execution.MethodExecutor.execute(MethodExecutor.java:31)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStepMethod(StepExecutionStage.java:66)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStep(StepExecutionStage.java:59)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.execute(StepExecutionStage.java:41)<br/>	at com.thoughtworks.gauge.execution.ExecutionPipeline.start(ExecutionPipeline.java:19)<br/>	at com.thoughtworks.gauge.processor.ExecuteStepProcessor.process(ExecuteStepProcessor.java:40)<br/>	at com.thoughtworks.gauge.RunnerServiceHandler.lambda$executeStep$7(RunnerServiceHandler.java:166)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)<br/>	at java.base/java.lang.Thread.run(Thread.java:1583)<br/></pre>
       </div>
       
          <div class="screenshot-container">
           <div class="screenshot">
-            <a href="../images/screenshot-703d5621-7d8d-4977-890b-233b9f682e06.png" rel="lightbox">
-              <img src="../images/screenshot-703d5621-7d8d-4977-890b-233b9f682e06.png" class="screenshot-thumbnail" />
+            <a href="../images/screenshot-52fbced6-6539-4f65-81db-978cfc01466d.png" rel="lightbox">
+              <img src="../images/screenshot-52fbced6-6539-4f65-81db-978cfc01466d.png" class="screenshot-thumbnail" />
             </a>
           </div>
         </div>
@@ -3725,7 +3734,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:01</span>
+      <span class="time">Execution Time : 00:00:03</span>
     </h5>
   
   <div class="step-info passed">
@@ -3932,7 +3941,7 @@
   <div class="scenario-head">
     <h3 class="head borderBottom">Khi có ít nhất một đêm trùng với booking đã có</h3>
     
-    <span class="time">00:00:17</span>
+    <span class="time">00:00:19</span>
 
 	
   
@@ -4565,13 +4574,13 @@
         <h4 class="error-message">
           <pre>java.lang.AssertionError: [Phải có thông báo lỗi, thực tế không ở form đặt phòng] <br/>Expecting actual not to be empty</pre>
         </h4>
-        <pre class="stacktrace">java.lang.AssertionError: [Phải có thông báo lỗi, thực tế không ở form đặt phòng] <br/>Expecting actual not to be empty<br/>	at steps.ReservationSteps.verifyAnyError(ReservationSteps.java:112)<br/>	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)<br/>	at java.base/java.lang.reflect.Method.invoke(Method.java:580)<br/>	at com.thoughtworks.gauge.execution.MethodExecutor.execute(MethodExecutor.java:31)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStepMethod(StepExecutionStage.java:66)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStep(StepExecutionStage.java:59)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.execute(StepExecutionStage.java:41)<br/>	at com.thoughtworks.gauge.execution.ExecutionPipeline.start(ExecutionPipeline.java:19)<br/>	at com.thoughtworks.gauge.processor.ExecuteStepProcessor.process(ExecuteStepProcessor.java:40)<br/>	at com.thoughtworks.gauge.RunnerServiceHandler.lambda$executeStep$7(RunnerServiceHandler.java:166)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)<br/>	at java.base/java.lang.Thread.run(Thread.java:1583)<br/></pre>
+        <pre class="stacktrace">java.lang.AssertionError: [Phải có thông báo lỗi, thực tế không ở form đặt phòng] <br/>Expecting actual not to be empty<br/>	at steps.ReservationSteps.verifyAnyError(ReservationSteps.java:124)<br/>	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)<br/>	at java.base/java.lang.reflect.Method.invoke(Method.java:580)<br/>	at com.thoughtworks.gauge.execution.MethodExecutor.execute(MethodExecutor.java:31)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStepMethod(StepExecutionStage.java:66)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStep(StepExecutionStage.java:59)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.execute(StepExecutionStage.java:41)<br/>	at com.thoughtworks.gauge.execution.ExecutionPipeline.start(ExecutionPipeline.java:19)<br/>	at com.thoughtworks.gauge.processor.ExecuteStepProcessor.process(ExecuteStepProcessor.java:40)<br/>	at com.thoughtworks.gauge.RunnerServiceHandler.lambda$executeStep$7(RunnerServiceHandler.java:166)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)<br/>	at java.base/java.lang.Thread.run(Thread.java:1583)<br/></pre>
       </div>
       
          <div class="screenshot-container">
           <div class="screenshot">
-            <a href="../images/screenshot-5898cf53-4112-42cf-ad28-7df43cfb1aaa.png" rel="lightbox">
-              <img src="../images/screenshot-5898cf53-4112-42cf-ad28-7df43cfb1aaa.png" class="screenshot-thumbnail" />
+            <a href="../images/screenshot-d161368c-b320-4d18-bbaa-56f1b021ebe7.png" rel="lightbox">
+              <img src="../images/screenshot-d161368c-b320-4d18-bbaa-56f1b021ebe7.png" class="screenshot-thumbnail" />
             </a>
           </div>
         </div>
@@ -4612,7 +4621,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:02</span>
+      <span class="time">Execution Time : 00:00:04</span>
     </h5>
   
   <div class="step-info passed">
@@ -4805,6 +4814,901 @@
   <div class="scenario-head">
     <h3 class="head borderBottom">Khi có ít nhất một đêm trùng với booking đã có</h3>
     
+    <span class="time">00:00:20</span>
+
+	
+  
+
+	</div>
+  
+  
+
+  
+  
+
+  
+	
+
+  
+    <div class="context-step">
+      
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        thiết lập phòng 
+      </span>
+    
+  
+    
+      <span class="parameter">"Single"</span>
+    
+  
+    
+      <span>
+         đã có booking từ 
+      </span>
+    
+  
+    
+      <span class="parameter">"2027-03-10"</span>
+    
+  
+    
+      <span>
+         đến 
+      </span>
+    
+  
+    
+      <span class="parameter">"2027-03-15"</span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+    </div>
+  
+  
+    
+  
+    <span></span>
+  
+
+  
+    
+  
+    <span></span>
+  
+
+  
+    
+  
+    
+  
+  <div class="step concept">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:01</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  <i class="fa fa-plus-square" aria-hidden="true"></i>
+  
+  
+    
+      <span>
+        mở form đặt phòng 
+      </span>
+    
+  
+    
+      <span class="parameter">"Single"</span>
+    
+  
+    
+      <span>
+         từ 
+      </span>
+    
+  
+    
+      <span class="parameter">"2027-03-08"</span>
+    
+  
+    
+      <span>
+         đến 
+      </span>
+    
+  
+    
+      <span class="parameter">"2027-03-12"</span>
+    
+  
+  </div>
+
+  </li></ul></div></div>
+  <div class="concept-steps">
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:01</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        mở trang chi tiết phòng 
+      </span>
+    
+  
+    
+      <span class="parameter">"Single"</span>
+    
+  
+    
+      <span>
+         từ 
+      </span>
+    
+  
+    
+      <span class="parameter">"2027-03-08"</span>
+    
+  
+    
+      <span>
+         đến 
+      </span>
+    
+  
+    
+      <span class="parameter">"2027-03-12"</span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        bấm button 
+      </span>
+    
+  
+    
+      <span class="parameter">"Reserve Now"</span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        kiểm tra hiển thị form đặt phòng
+      </span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+  </div>
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step concept">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  <i class="fa fa-plus-square" aria-hidden="true"></i>
+  
+  
+    
+      <span>
+        nhập thông tin khách hợp lệ
+      </span>
+    
+  
+  </div>
+
+  </li></ul></div></div>
+  <div class="concept-steps">
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        nhập thông tin khách 
+      </span>
+    
+  
+    
+      <div class="inline-table">
+        <div>
+          <table>
+  <tr>
+    <th>field</th><th>value</th>
+  </tr>
+  <tbody>
+    
+    <tr><td>Firstname</td><td>Nguyen Van</td></tr>
+    
+    <tr><td>Lastname</td><td>Anh</td></tr>
+    
+    <tr><td>Email</td><td>trainee@example.com</td></tr>
+    
+    <tr><td>Phone</td><td>09012345678</td></tr>
+    
+  </tbody>
+</table>
+
+        </div>
+      </div>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+  </div>
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:00</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        bấm button 
+      </span>
+    
+  
+    
+      <span class="parameter">"Reserve Now"</span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:10</span>
+    </h5>
+  
+  <div class="step-info failed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        kiểm tra hiển thị thông báo lỗi
+      </span>
+    
+  
+  </div>
+
+  
+    
+        
+  <div class="error-container failed">
+    <div class="exception-container">
+      <div class="exception">
+        <h4 class="error-message">
+          <pre>java.lang.AssertionError: [Phải có thông báo lỗi, thực tế không ở form đặt phòng] <br/>Expecting actual not to be empty</pre>
+        </h4>
+        <pre class="stacktrace">java.lang.AssertionError: [Phải có thông báo lỗi, thực tế không ở form đặt phòng] <br/>Expecting actual not to be empty<br/>	at steps.ReservationSteps.verifyAnyError(ReservationSteps.java:124)<br/>	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)<br/>	at java.base/java.lang.reflect.Method.invoke(Method.java:580)<br/>	at com.thoughtworks.gauge.execution.MethodExecutor.execute(MethodExecutor.java:31)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStepMethod(StepExecutionStage.java:66)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStep(StepExecutionStage.java:59)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.execute(StepExecutionStage.java:41)<br/>	at com.thoughtworks.gauge.execution.ExecutionPipeline.start(ExecutionPipeline.java:19)<br/>	at com.thoughtworks.gauge.processor.ExecuteStepProcessor.process(ExecuteStepProcessor.java:40)<br/>	at com.thoughtworks.gauge.RunnerServiceHandler.lambda$executeStep$7(RunnerServiceHandler.java:166)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)<br/>	at java.base/java.lang.Thread.run(Thread.java:1583)<br/></pre>
+      </div>
+      
+         <div class="screenshot-container">
+          <div class="screenshot">
+            <a href="../images/screenshot-c4e1bc8d-1f49-469f-8f11-a8442229f116.png" rel="lightbox">
+              <img src="../images/screenshot-c4e1bc8d-1f49-469f-8f11-a8442229f116.png" class="screenshot-thumbnail" />
+            </a>
+          </div>
+        </div>
+      
+    </div>
+  </div>
+
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+    
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:03</span>
+    </h5>
+  
+  <div class="step-info failed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        kiểm tra lịch phòng 
+      </span>
+    
+  
+    
+      <span class="parameter">"Single"</span>
+    
+  
+    
+      <span>
+         chỉ có 
+      </span>
+    
+  
+    
+      <span class="parameter">"1"</span>
+    
+  
+    
+      <span>
+         booking 
+      </span>
+    
+  
+    
+      <span class="parameter">"Unavailable"</span>
+    
+  
+    
+      <span>
+         từ 
+      </span>
+    
+  
+    
+      <span class="parameter">"2027-03-10"</span>
+    
+  
+    
+      <span>
+         đến 
+      </span>
+    
+  
+    
+      <span class="parameter">"2027-03-15"</span>
+    
+  
+  </div>
+
+  
+    
+        
+  <div class="error-container failed">
+    <div class="exception-container">
+      <div class="exception">
+        <h4 class="error-message">
+          <pre>java.lang.AssertionError: [Số booking từng đêm từ 2027-03-10 đến 2027-03-15] <br/>Expecting ArrayList:<br/>  [0, 0, 0, 0, 0]<br/>to contain only:<br/>  [1]<br/>element(s) not found:<br/>  [1]<br/>and element(s) not expected:<br/>  [0, 0, 0, 0, 0]<br/></pre>
+        </h4>
+        <pre class="stacktrace">java.lang.AssertionError: [Số booking từng đêm từ 2027-03-10 đến 2027-03-15] <br/>Expecting ArrayList:<br/>  [0, 0, 0, 0, 0]<br/>to contain only:<br/>  [1]<br/>element(s) not found:<br/>  [1]<br/>and element(s) not expected:<br/>  [0, 0, 0, 0, 0]<br/><br/>	at steps.BookingResultSteps.verifyBookingCount(BookingResultSteps.java:28)<br/>	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)<br/>	at java.base/java.lang.reflect.Method.invoke(Method.java:580)<br/>	at com.thoughtworks.gauge.execution.MethodExecutor.execute(MethodExecutor.java:31)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStepMethod(StepExecutionStage.java:66)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStep(StepExecutionStage.java:59)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.execute(StepExecutionStage.java:41)<br/>	at com.thoughtworks.gauge.execution.ExecutionPipeline.start(ExecutionPipeline.java:19)<br/>	at com.thoughtworks.gauge.processor.ExecuteStepProcessor.process(ExecuteStepProcessor.java:40)<br/>	at com.thoughtworks.gauge.RunnerServiceHandler.lambda$executeStep$7(RunnerServiceHandler.java:166)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)<br/>	at java.base/java.lang.Thread.run(Thread.java:1583)<br/></pre>
+      </div>
+      
+         <div class="screenshot-container">
+          <div class="screenshot">
+            <a href="../images/screenshot-d5fa3dd4-962a-487a-83b8-cb5c028543c3.png" rel="lightbox">
+              <img src="../images/screenshot-d5fa3dd4-962a-487a-83b8-cb5c028543c3.png" class="screenshot-thumbnail" />
+            </a>
+          </div>
+        </div>
+      
+    </div>
+  </div>
+
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+  
+  
+    <div class="context-step">
+      
+  
+    
+  
+  <div class="step">
+  
+  
+    <h5 class="execution-time">
+      <span class="time">Execution Time : 00:00:01</span>
+    </h5>
+  
+  <div class="step-info passed">
+  
+  <ul>
+    <li class="step">
+      <div class="step-txt">
+
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+    
+      <span>
+        xóa các booking do test tạo
+      </span>
+    
+  
+  </div>
+
+  
+    
+    
+  
+
+    
+    
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+	</li></ul></div></div>
+  
+    
+  
+
+  
+
+    </div>
+  
+
+  
+  
+
+  
+  
+
+  
+	
+	</div>
+
+      
+        
+          
+  
+
+        
+        
+	
+  
+    <div class="scenario-container failed hidden" data-scenario-row-index='2'>
+      
+  
+
+	
+  <div class="scenario-head">
+    <h3 class="head borderBottom">Khi có ít nhất một đêm trùng với booking đã có</h3>
+    
     <span class="time">00:00:18</span>
 
 	
@@ -4961,879 +5865,6 @@
     
   
     
-      <span class="parameter">"2027-03-08"</span>
-    
-  
-    
-      <span>
-         đến 
-      </span>
-    
-  
-    
-      <span class="parameter">"2027-03-12"</span>
-    
-  
-  </div>
-
-  </li></ul></div></div>
-  <div class="concept-steps">
-  
-    
-  
-    
-  
-  <div class="step">
-  
-  
-    <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:01</span>
-    </h5>
-  
-  <div class="step-info passed">
-  
-  <ul>
-    <li class="step">
-      <div class="step-txt">
-
-
-  
-  
-
-  
-  
-
-  
-
-  
-  
-  
-    
-      <span>
-        mở trang chi tiết phòng 
-      </span>
-    
-  
-    
-      <span class="parameter">"Single"</span>
-    
-  
-    
-      <span>
-         từ 
-      </span>
-    
-  
-    
-      <span class="parameter">"2027-03-08"</span>
-    
-  
-    
-      <span>
-         đến 
-      </span>
-    
-  
-    
-      <span class="parameter">"2027-03-12"</span>
-    
-  
-  </div>
-
-  
-    
-    
-  
-
-    
-    
-  
-
-  
-  
-  
-  
-
-  
-  
-
-  
-	</li></ul></div></div>
-  
-    
-  
-
-  
-
-  
-    
-  
-    
-  
-  <div class="step">
-  
-  
-    <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
-    </h5>
-  
-  <div class="step-info passed">
-  
-  <ul>
-    <li class="step">
-      <div class="step-txt">
-
-
-  
-  
-
-  
-  
-
-  
-
-  
-  
-  
-    
-      <span>
-        bấm button 
-      </span>
-    
-  
-    
-      <span class="parameter">"Reserve Now"</span>
-    
-  
-  </div>
-
-  
-    
-    
-  
-
-    
-    
-  
-
-  
-  
-  
-  
-
-  
-  
-
-  
-	</li></ul></div></div>
-  
-    
-  
-
-  
-
-  
-    
-  
-    
-  
-  <div class="step">
-  
-  
-    <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
-    </h5>
-  
-  <div class="step-info passed">
-  
-  <ul>
-    <li class="step">
-      <div class="step-txt">
-
-
-  
-  
-
-  
-  
-
-  
-
-  
-  
-  
-    
-      <span>
-        kiểm tra hiển thị form đặt phòng
-      </span>
-    
-  
-  </div>
-
-  
-    
-    
-  
-
-    
-    
-  
-
-  
-  
-  
-  
-
-  
-  
-
-  
-	</li></ul></div></div>
-  
-    
-  
-
-  
-
-  
-  </div>
-
-  
-
-  
-    
-  
-    
-  
-  <div class="step concept">
-  
-  
-    <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
-    </h5>
-  
-  <div class="step-info passed">
-  
-  <ul>
-    <li class="step">
-      <div class="step-txt">
-
-
-  <i class="fa fa-plus-square" aria-hidden="true"></i>
-  
-  
-    
-      <span>
-        nhập thông tin khách hợp lệ
-      </span>
-    
-  
-  </div>
-
-  </li></ul></div></div>
-  <div class="concept-steps">
-  
-    
-  
-    
-  
-  <div class="step">
-  
-  
-    <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
-    </h5>
-  
-  <div class="step-info passed">
-  
-  <ul>
-    <li class="step">
-      <div class="step-txt">
-
-
-  
-  
-
-  
-  
-
-  
-
-  
-  
-  
-    
-      <span>
-        nhập thông tin khách 
-      </span>
-    
-  
-    
-      <div class="inline-table">
-        <div>
-          <table>
-  <tr>
-    <th>field</th><th>value</th>
-  </tr>
-  <tbody>
-    
-    <tr><td>Firstname</td><td>Nguyen Van</td></tr>
-    
-    <tr><td>Lastname</td><td>Anh</td></tr>
-    
-    <tr><td>Email</td><td>trainee@example.com</td></tr>
-    
-    <tr><td>Phone</td><td>09012345678</td></tr>
-    
-  </tbody>
-</table>
-
-        </div>
-      </div>
-    
-  
-  </div>
-
-  
-    
-    
-  
-
-    
-    
-  
-
-  
-  
-  
-  
-
-  
-  
-
-  
-	</li></ul></div></div>
-  
-    
-  
-
-  
-
-  
-  </div>
-
-  
-
-  
-    
-  
-    
-  
-  <div class="step">
-  
-  
-    <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
-    </h5>
-  
-  <div class="step-info passed">
-  
-  <ul>
-    <li class="step">
-      <div class="step-txt">
-
-
-  
-  
-
-  
-  
-
-  
-
-  
-  
-  
-    
-      <span>
-        bấm button 
-      </span>
-    
-  
-    
-      <span class="parameter">"Reserve Now"</span>
-    
-  
-  </div>
-
-  
-    
-    
-  
-
-    
-    
-  
-
-  
-  
-  
-  
-
-  
-  
-
-  
-	</li></ul></div></div>
-  
-    
-  
-
-  
-
-  
-    
-  
-    
-  
-  <div class="step">
-  
-  
-    <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:10</span>
-    </h5>
-  
-  <div class="step-info failed">
-  
-  <ul>
-    <li class="step">
-      <div class="step-txt">
-
-
-  
-  
-
-  
-  
-
-  
-
-  
-  
-  
-    
-      <span>
-        kiểm tra hiển thị thông báo lỗi
-      </span>
-    
-  
-  </div>
-
-  
-    
-        
-  <div class="error-container failed">
-    <div class="exception-container">
-      <div class="exception">
-        <h4 class="error-message">
-          <pre>java.lang.AssertionError: [Phải có thông báo lỗi, thực tế không ở form đặt phòng] <br/>Expecting actual not to be empty</pre>
-        </h4>
-        <pre class="stacktrace">java.lang.AssertionError: [Phải có thông báo lỗi, thực tế không ở form đặt phòng] <br/>Expecting actual not to be empty<br/>	at steps.ReservationSteps.verifyAnyError(ReservationSteps.java:112)<br/>	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)<br/>	at java.base/java.lang.reflect.Method.invoke(Method.java:580)<br/>	at com.thoughtworks.gauge.execution.MethodExecutor.execute(MethodExecutor.java:31)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStepMethod(StepExecutionStage.java:66)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStep(StepExecutionStage.java:59)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.execute(StepExecutionStage.java:41)<br/>	at com.thoughtworks.gauge.execution.ExecutionPipeline.start(ExecutionPipeline.java:19)<br/>	at com.thoughtworks.gauge.processor.ExecuteStepProcessor.process(ExecuteStepProcessor.java:40)<br/>	at com.thoughtworks.gauge.RunnerServiceHandler.lambda$executeStep$7(RunnerServiceHandler.java:166)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)<br/>	at java.base/java.lang.Thread.run(Thread.java:1583)<br/></pre>
-      </div>
-      
-         <div class="screenshot-container">
-          <div class="screenshot">
-            <a href="../images/screenshot-88ca400c-073b-4353-babf-1c8526de4780.png" rel="lightbox">
-              <img src="../images/screenshot-88ca400c-073b-4353-babf-1c8526de4780.png" class="screenshot-thumbnail" />
-            </a>
-          </div>
-        </div>
-      
-    </div>
-  </div>
-
-    
-    
-  
-
-    
-    
-  
-
-  
-  
-  
-  
-
-  
-  
-
-  
-	</li></ul></div></div>
-  
-    
-  
-
-  
-
-  
-    
-  
-    
-  
-  <div class="step">
-  
-  
-    <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:02</span>
-    </h5>
-  
-  <div class="step-info passed">
-  
-  <ul>
-    <li class="step">
-      <div class="step-txt">
-
-
-  
-  
-
-  
-  
-
-  
-
-  
-  
-  
-    
-      <span>
-        kiểm tra lịch phòng 
-      </span>
-    
-  
-    
-      <span class="parameter">"Single"</span>
-    
-  
-    
-      <span>
-         chỉ có 
-      </span>
-    
-  
-    
-      <span class="parameter">"1"</span>
-    
-  
-    
-      <span>
-         booking 
-      </span>
-    
-  
-    
-      <span class="parameter">"Unavailable"</span>
-    
-  
-    
-      <span>
-         từ 
-      </span>
-    
-  
-    
-      <span class="parameter">"2027-03-10"</span>
-    
-  
-    
-      <span>
-         đến 
-      </span>
-    
-  
-    
-      <span class="parameter">"2027-03-15"</span>
-    
-  
-  </div>
-
-  
-    
-    
-  
-
-    
-    
-  
-
-  
-  
-  
-  
-
-  
-  
-
-  
-	</li></ul></div></div>
-  
-    
-  
-
-  
-
-  
-  
-    <div class="context-step">
-      
-  
-    
-  
-  <div class="step">
-  
-  
-    <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:01</span>
-    </h5>
-  
-  <div class="step-info passed">
-  
-  <ul>
-    <li class="step">
-      <div class="step-txt">
-
-
-  
-  
-
-  
-  
-
-  
-
-  
-  
-  
-    
-      <span>
-        xóa các booking do test tạo
-      </span>
-    
-  
-  </div>
-
-  
-    
-    
-  
-
-    
-    
-  
-
-  
-  
-  
-  
-
-  
-  
-
-  
-	</li></ul></div></div>
-  
-    
-  
-
-  
-
-    </div>
-  
-
-  
-  
-
-  
-  
-
-  
-	
-	</div>
-
-      
-        
-          
-  
-
-        
-        
-	
-  
-    <div class="scenario-container failed hidden" data-scenario-row-index='2'>
-      
-  
-
-	
-  <div class="scenario-head">
-    <h3 class="head borderBottom">Khi có ít nhất một đêm trùng với booking đã có</h3>
-    
-    <span class="time">00:00:17</span>
-
-	
-  
-
-	</div>
-  
-  
-
-  
-  
-
-  
-	
-
-  
-    <div class="context-step">
-      
-  
-    
-  
-  <div class="step">
-  
-  
-    <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:00</span>
-    </h5>
-  
-  <div class="step-info passed">
-  
-  <ul>
-    <li class="step">
-      <div class="step-txt">
-
-
-  
-  
-
-  
-  
-
-  
-
-  
-  
-  
-    
-      <span>
-        thiết lập phòng 
-      </span>
-    
-  
-    
-      <span class="parameter">"Single"</span>
-    
-  
-    
-      <span>
-         đã có booking từ 
-      </span>
-    
-  
-    
-      <span class="parameter">"2027-03-10"</span>
-    
-  
-    
-      <span>
-         đến 
-      </span>
-    
-  
-    
-      <span class="parameter">"2027-03-15"</span>
-    
-  
-  </div>
-
-  
-    
-    
-  
-
-    
-    
-  
-
-  
-  
-  
-  
-
-  
-  
-
-  
-	</li></ul></div></div>
-  
-    
-  
-
-  
-
-    </div>
-  
-  
-    
-  
-    <span></span>
-  
-
-  
-    
-  
-    <span></span>
-  
-
-  
-    
-  
-    
-  
-  <div class="step concept">
-  
-  
-    <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:01</span>
-    </h5>
-  
-  <div class="step-info passed">
-  
-  <ul>
-    <li class="step">
-      <div class="step-txt">
-
-
-  <i class="fa fa-plus-square" aria-hidden="true"></i>
-  
-  
-    
-      <span>
-        mở form đặt phòng 
-      </span>
-    
-  
-    
-      <span class="parameter">"Single"</span>
-    
-  
-    
-      <span>
-         từ 
-      </span>
-    
-  
-    
       <span class="parameter">"2027-03-13"</span>
     
   
@@ -6311,13 +6342,13 @@
         <h4 class="error-message">
           <pre>java.lang.AssertionError: [Phải có thông báo lỗi, thực tế không ở form đặt phòng] <br/>Expecting actual not to be empty</pre>
         </h4>
-        <pre class="stacktrace">java.lang.AssertionError: [Phải có thông báo lỗi, thực tế không ở form đặt phòng] <br/>Expecting actual not to be empty<br/>	at steps.ReservationSteps.verifyAnyError(ReservationSteps.java:112)<br/>	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)<br/>	at java.base/java.lang.reflect.Method.invoke(Method.java:580)<br/>	at com.thoughtworks.gauge.execution.MethodExecutor.execute(MethodExecutor.java:31)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStepMethod(StepExecutionStage.java:66)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStep(StepExecutionStage.java:59)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.execute(StepExecutionStage.java:41)<br/>	at com.thoughtworks.gauge.execution.ExecutionPipeline.start(ExecutionPipeline.java:19)<br/>	at com.thoughtworks.gauge.processor.ExecuteStepProcessor.process(ExecuteStepProcessor.java:40)<br/>	at com.thoughtworks.gauge.RunnerServiceHandler.lambda$executeStep$7(RunnerServiceHandler.java:166)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)<br/>	at java.base/java.lang.Thread.run(Thread.java:1583)<br/></pre>
+        <pre class="stacktrace">java.lang.AssertionError: [Phải có thông báo lỗi, thực tế không ở form đặt phòng] <br/>Expecting actual not to be empty<br/>	at steps.ReservationSteps.verifyAnyError(ReservationSteps.java:124)<br/>	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)<br/>	at java.base/java.lang.reflect.Method.invoke(Method.java:580)<br/>	at com.thoughtworks.gauge.execution.MethodExecutor.execute(MethodExecutor.java:31)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStepMethod(StepExecutionStage.java:66)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStep(StepExecutionStage.java:59)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.execute(StepExecutionStage.java:41)<br/>	at com.thoughtworks.gauge.execution.ExecutionPipeline.start(ExecutionPipeline.java:19)<br/>	at com.thoughtworks.gauge.processor.ExecuteStepProcessor.process(ExecuteStepProcessor.java:40)<br/>	at com.thoughtworks.gauge.RunnerServiceHandler.lambda$executeStep$7(RunnerServiceHandler.java:166)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)<br/>	at java.base/java.lang.Thread.run(Thread.java:1583)<br/></pre>
       </div>
       
          <div class="screenshot-container">
           <div class="screenshot">
-            <a href="../images/screenshot-f7eabdb4-4fe2-4eac-b83b-48064cf0cb97.png" rel="lightbox">
-              <img src="../images/screenshot-f7eabdb4-4fe2-4eac-b83b-48064cf0cb97.png" class="screenshot-thumbnail" />
+            <a href="../images/screenshot-460772b1-297c-40fe-b150-654e9bc36d55.png" rel="lightbox">
+              <img src="../images/screenshot-460772b1-297c-40fe-b150-654e9bc36d55.png" class="screenshot-thumbnail" />
             </a>
           </div>
         </div>
@@ -6551,7 +6582,7 @@
   <div class="scenario-head">
     <h3 class="head borderBottom">Khi có ít nhất một đêm trùng với booking đã có</h3>
     
-    <span class="time">00:00:19</span>
+    <span class="time">00:00:20</span>
 
 	
   
@@ -6576,7 +6607,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:01</span>
+      <span class="time">Execution Time : 00:00:00</span>
     </h5>
   
   <div class="step-info passed">
@@ -6677,7 +6708,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:01</span>
+      <span class="time">Execution Time : 00:00:02</span>
     </h5>
   
   <div class="step-info passed">
@@ -6733,7 +6764,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:01</span>
+      <span class="time">Execution Time : 00:00:02</span>
     </h5>
   
   <div class="step-info passed">
@@ -7184,13 +7215,13 @@
         <h4 class="error-message">
           <pre>java.lang.AssertionError: [Phải có thông báo lỗi, thực tế không ở form đặt phòng] <br/>Expecting actual not to be empty</pre>
         </h4>
-        <pre class="stacktrace">java.lang.AssertionError: [Phải có thông báo lỗi, thực tế không ở form đặt phòng] <br/>Expecting actual not to be empty<br/>	at steps.ReservationSteps.verifyAnyError(ReservationSteps.java:112)<br/>	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)<br/>	at java.base/java.lang.reflect.Method.invoke(Method.java:580)<br/>	at com.thoughtworks.gauge.execution.MethodExecutor.execute(MethodExecutor.java:31)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStepMethod(StepExecutionStage.java:66)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStep(StepExecutionStage.java:59)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.execute(StepExecutionStage.java:41)<br/>	at com.thoughtworks.gauge.execution.ExecutionPipeline.start(ExecutionPipeline.java:19)<br/>	at com.thoughtworks.gauge.processor.ExecuteStepProcessor.process(ExecuteStepProcessor.java:40)<br/>	at com.thoughtworks.gauge.RunnerServiceHandler.lambda$executeStep$7(RunnerServiceHandler.java:166)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)<br/>	at java.base/java.lang.Thread.run(Thread.java:1583)<br/></pre>
+        <pre class="stacktrace">java.lang.AssertionError: [Phải có thông báo lỗi, thực tế không ở form đặt phòng] <br/>Expecting actual not to be empty<br/>	at steps.ReservationSteps.verifyAnyError(ReservationSteps.java:124)<br/>	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)<br/>	at java.base/java.lang.reflect.Method.invoke(Method.java:580)<br/>	at com.thoughtworks.gauge.execution.MethodExecutor.execute(MethodExecutor.java:31)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStepMethod(StepExecutionStage.java:66)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStep(StepExecutionStage.java:59)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.execute(StepExecutionStage.java:41)<br/>	at com.thoughtworks.gauge.execution.ExecutionPipeline.start(ExecutionPipeline.java:19)<br/>	at com.thoughtworks.gauge.processor.ExecuteStepProcessor.process(ExecuteStepProcessor.java:40)<br/>	at com.thoughtworks.gauge.RunnerServiceHandler.lambda$executeStep$7(RunnerServiceHandler.java:166)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)<br/>	at java.base/java.lang.Thread.run(Thread.java:1583)<br/></pre>
       </div>
       
          <div class="screenshot-container">
           <div class="screenshot">
-            <a href="../images/screenshot-c83d9308-ecb4-47ef-ab9a-36b054560dec.png" rel="lightbox">
-              <img src="../images/screenshot-c83d9308-ecb4-47ef-ab9a-36b054560dec.png" class="screenshot-thumbnail" />
+            <a href="../images/screenshot-0ae16f66-c010-4dea-82b6-4152f89a3e99.png" rel="lightbox">
+              <img src="../images/screenshot-0ae16f66-c010-4dea-82b6-4152f89a3e99.png" class="screenshot-thumbnail" />
             </a>
           </div>
         </div>
@@ -7231,7 +7262,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:02</span>
+      <span class="time">Execution Time : 00:00:03</span>
     </h5>
   
   <div class="step-info passed">
@@ -7424,7 +7455,7 @@
   <div class="scenario-head">
     <h3 class="head borderBottom">Khi có ít nhất một đêm trùng với booking đã có</h3>
     
-    <span class="time">00:00:18</span>
+    <span class="time">00:00:19</span>
 
 	
   
@@ -8057,13 +8088,13 @@
         <h4 class="error-message">
           <pre>java.lang.AssertionError: [Phải có thông báo lỗi, thực tế không ở form đặt phòng] <br/>Expecting actual not to be empty</pre>
         </h4>
-        <pre class="stacktrace">java.lang.AssertionError: [Phải có thông báo lỗi, thực tế không ở form đặt phòng] <br/>Expecting actual not to be empty<br/>	at steps.ReservationSteps.verifyAnyError(ReservationSteps.java:112)<br/>	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)<br/>	at java.base/java.lang.reflect.Method.invoke(Method.java:580)<br/>	at com.thoughtworks.gauge.execution.MethodExecutor.execute(MethodExecutor.java:31)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStepMethod(StepExecutionStage.java:66)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStep(StepExecutionStage.java:59)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.execute(StepExecutionStage.java:41)<br/>	at com.thoughtworks.gauge.execution.ExecutionPipeline.start(ExecutionPipeline.java:19)<br/>	at com.thoughtworks.gauge.processor.ExecuteStepProcessor.process(ExecuteStepProcessor.java:40)<br/>	at com.thoughtworks.gauge.RunnerServiceHandler.lambda$executeStep$7(RunnerServiceHandler.java:166)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)<br/>	at java.base/java.lang.Thread.run(Thread.java:1583)<br/></pre>
+        <pre class="stacktrace">java.lang.AssertionError: [Phải có thông báo lỗi, thực tế không ở form đặt phòng] <br/>Expecting actual not to be empty<br/>	at steps.ReservationSteps.verifyAnyError(ReservationSteps.java:124)<br/>	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)<br/>	at java.base/java.lang.reflect.Method.invoke(Method.java:580)<br/>	at com.thoughtworks.gauge.execution.MethodExecutor.execute(MethodExecutor.java:31)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStepMethod(StepExecutionStage.java:66)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.executeStep(StepExecutionStage.java:59)<br/>	at com.thoughtworks.gauge.execution.StepExecutionStage.execute(StepExecutionStage.java:41)<br/>	at com.thoughtworks.gauge.execution.ExecutionPipeline.start(ExecutionPipeline.java:19)<br/>	at com.thoughtworks.gauge.processor.ExecuteStepProcessor.process(ExecuteStepProcessor.java:40)<br/>	at com.thoughtworks.gauge.RunnerServiceHandler.lambda$executeStep$7(RunnerServiceHandler.java:166)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)<br/>	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)<br/>	at java.base/java.lang.Thread.run(Thread.java:1583)<br/></pre>
       </div>
       
          <div class="screenshot-container">
           <div class="screenshot">
-            <a href="../images/screenshot-6682e7c2-43a1-4231-83d3-d48db8cad8f3.png" rel="lightbox">
-              <img src="../images/screenshot-6682e7c2-43a1-4231-83d3-d48db8cad8f3.png" class="screenshot-thumbnail" />
+            <a href="../images/screenshot-abbc4e14-27e8-4733-9c84-54e61df8e16b.png" rel="lightbox">
+              <img src="../images/screenshot-abbc4e14-27e8-4733-9c84-54e61df8e16b.png" class="screenshot-thumbnail" />
             </a>
           </div>
         </div>
@@ -8104,7 +8135,7 @@
   
   
     <h5 class="execution-time">
-      <span class="time">Execution Time : 00:00:02</span>
+      <span class="time">Execution Time : 00:00:03</span>
     </h5>
   
   <div class="step-info passed">

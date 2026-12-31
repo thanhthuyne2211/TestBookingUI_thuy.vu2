@@ -57,9 +57,8 @@ Sau khi chạy, mở file `reports/html-report/index.html` bằng trình duyệt
 
 ## Kết quả lần chạy nộp bài
 
-- Ngày chạy: 31/12/2026, lúc 11:17
-- Kết quả spec 01 đến 05: 14 scenario pass, 7 scenario fail (42 lượt chạy: 30 pass, 12 fail)
-- Spec 06 được viết sau, chạy riêng lúc 11:34: 2 scenario fail. Báo cáo trong `report/html-report` chưa gồm spec này.
+- Ngày chạy: 31/12/2026, lúc 11:45
+- Kết quả: 14 scenario pass, 9 scenario fail (45 lượt chạy: 30 pass, 15 fail)
 
 | Scenario fail | Kết quả mong đợi | Kết quả thực tế |
 | --- | --- | --- |
@@ -67,13 +66,15 @@ Sau khi chạy, mở file `reports/html-report/index.html` bằng trình duyệt
 | Chọn Reserve Now bị lỗi: khi họ, tên, email hoặc số điện thoại chỉ có khoảng trắng | Form báo lỗi, không tạo booking | Riêng ô Phone: vẫn tạo booking. Ba ô còn lại báo lỗi đúng |
 | Đặt phòng thành công: khi ngày trả trùng ngày nhận của khách sau | Đặt phòng thành công | Trang bị crash |
 | Đặt phòng thất bại: khi ngày trả trùng hoặc trước ngày nhận | Hiện thông báo lỗi, lịch giữ nguyên | Trang bị crash, lịch giữ nguyên |
-| Đặt phòng thất bại: khi có ít nhất một đêm trùng với booking đã có | Hiện thông báo lỗi, lịch giữ nguyên | Trang bị crash ở cả 5 kiểu trùng, lịch giữ nguyên |
+| Đặt phòng thất bại: khi có ít nhất một đêm trùng với booking đã có | Hiện thông báo lỗi, lịch giữ nguyên | Trang bị crash ở cả 5 kiểu trùng. Lịch giữ nguyên ở 4 kiểu, xem ghi chú bên dưới |
 | Đặt phòng thất bại: khi khách khác đặt cùng ngày trong lúc đang điền form | Hiện thông báo lỗi, không tạo thêm booking | Trang bị crash, không tạo thêm booking |
 | Đặt phòng thất bại: khi mất mạng lúc bấm Reserve Now | Hiện thông báo lỗi, lịch giữ nguyên | Vẫn ở form nhưng không có thông báo nào, lịch giữ nguyên |
 | Mở form đặt phòng thất bại: khi phòng không tồn tại | Hiện thông báo lỗi, không có nút "Reserve Now" | Trang tải mãi, không có thông báo, không có nút "Reserve Now" |
 | Mở form đặt phòng thất bại: khi thiếu ngày nhận hoặc ngày trả | Hiện thông báo lỗi, không có nút "Reserve Now" | Không có thông báo, không có nút "Reserve Now" |
 
 Khi trang bị crash, màn hình hiện "This page couldn't load". Báo cáo ghi các trường hợp này là "không ở form đặt phòng", kèm ảnh chụp màn hình.
+
+Ghi chú: ở dòng dữ liệu từ 2027-03-08 đến 2027-03-12, booking có sẵn không còn trên lịch lúc kiểm tra. Lần chạy lúc 11:17 thì dòng này vẫn giữ nguyên lịch. Trang demo dùng chung và có thể tự xóa dữ liệu giữa chừng, nên chưa kết luận đây là lỗi.
 
 Cần làm rõ yêu cầu: số điện thoại có bắt buộc chỉ gồm chữ số không, và giao diện cần hiện thông báo gì khi mất mạng, khi phòng không tồn tại hoặc khi thiếu ngày.
 
