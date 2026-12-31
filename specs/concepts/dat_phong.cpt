@@ -1,0 +1,19 @@
+# mở form đặt phòng <room> từ <checkIn> đến <checkOut>
+* mở trang chi tiết phòng <room> từ <checkIn> đến <checkOut>
+* bấm button "Reserve Now"
+* kiểm tra hiển thị form đặt phòng
+
+# nhập thông tin khách hợp lệ
+* nhập thông tin khách
+
+   |field    |value              |
+   |---------|-------------------|
+   |Firstname|Nguyen Van         |
+   |Lastname |Anh                |
+   |Email    |trainee@example.com|
+   |Phone    |09012345678        |
+
+# kiểm tra đặt phòng thành công ở phòng <room> từ <checkIn> đến <checkOut>
+* kiểm tra hiển thị "Booking Confirmed"
+* kiểm tra ngày đã đặt từ <checkIn> đến <checkOut>
+* kiểm tra trang Admin hiện booking của khách vừa nhập ở phòng <room> từ <checkIn> đến <checkOut>
