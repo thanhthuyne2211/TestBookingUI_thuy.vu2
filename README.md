@@ -15,7 +15,7 @@ Hình thức đã chọn: **UI Automation Testing**.
 | `05_dat_phong_that_bai.spec` | Ngày không hợp lệ, trùng lịch, mất mạng | 4 | P2 |
 | `06_mo_form_dat_phong_that_bai.spec` | Phòng không tồn tại, thiếu ngày nhận hoặc ngày trả | 2 | P2 |
 
-Tổng cộng 23 scenario. Scenario có bảng dữ liệu chạy một lần cho mỗi dòng, nên có 45 lượt chạy.
+Tổng cộng 23 scenario. Trong đó 9 scenario có bảng dữ liệu, mỗi dòng trong bảng là một lượt chạy, nên tổng số lượt chạy là 45.
 
 Ngoài phạm vi: method, Content-Type, cấu trúc JSON và token (đã kiểm tra bằng API ở tuần 3); tìm phòng ở trang chủ và chọn ngày trên lịch.
 
@@ -57,8 +57,18 @@ Sau khi chạy, mở file `reports/html-report/index.html` bằng trình duyệt
 
 ## Kết quả lần chạy nộp bài
 
-- Ngày chạy: 31/12/2026, lúc 11:45
-- Kết quả: 14 scenario pass, 9 scenario fail (45 lượt chạy: 30 pass, 15 fail)
+Ngày chạy: 31/12/2026, lúc 11:45.
+
+| Đếm theo | Pass | Fail | Tổng |
+| --- | --- | --- | --- |
+| Scenario | 14 | 9 | 23 |
+| Lượt chạy | 30 | 15 | 45 |
+
+Scenario có bảng dữ liệu chỉ cần một dòng fail là cả scenario tính là fail.
+
+Báo cáo Gauge gộp hai cách đếm trên cùng một hàng: "Total Scenario" 45 là số lượt chạy, còn "Failed" 9 và "Passed" 14 là số scenario.
+
+Các scenario fail:
 
 | Scenario fail | Kết quả mong đợi | Kết quả thực tế |
 | --- | --- | --- |
